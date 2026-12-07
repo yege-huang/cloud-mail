@@ -1,0 +1,21 @@
+# ...
+[ai]
+binding = "ai"
+
+[[d1_databases]]
+binding = "db"
+database_id = "d90c679f-665a-47e5-bdb2-1d1603ee98e4"
+
+[[send_email]]
+name = "forward"
+
+[[kv_namespaces]]
+binding = "kv"
+id = "06a9445c49b84c17b37944e099349138"
+
+[[unsafe.bindings]]
+name = "ws"
+type = "durable_object_namespace"
+class_name = "MailHub"
+namespace_id = "60bb13adae76487f884e5bf549e0ac4d"
+# ...
